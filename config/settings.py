@@ -1,8 +1,4 @@
 from pathlib import Path
-Django>=5.0
-Pillow>=10.0
-gunicorn
-whitenoise
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
